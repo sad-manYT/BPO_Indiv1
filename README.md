@@ -179,7 +179,7 @@ feature/task3-figures
 1. Клонировать репозиторий:
 
 ```bash
-git clone https://github.com/USERNAME/BPO_Indiv1.git
+git clone https://github.com/sad-manYT/BPO_Indiv1.git
 ```
 
 2. Открыть файл:
